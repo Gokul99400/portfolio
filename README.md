@@ -1,15 +1,38 @@
-# S. Gokul Kumar – Portfolio (HTML, CSS, vanilla JS)
+# S. Gokul Kumar — portfolio preview
 
-**Open locally:** double-click `index.html`, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
+This is a local redesign preview made from a separate copy of the existing portfolio. It uses HTML, CSS, and vanilla JavaScript; no deployment or GitHub Pages configuration is included.
 
-**Photo:** replace `assets/profile-photo.jpg` (portrait, about 4:5, under 300 KB).
-**Resume:** replace `assets/Gokul_Kumar_S_Resume.pdf`; the View and Download buttons use it.
-**Favicon:** `assets/favicon.png`.
-**Projects and skills:** edit the `PROJECTS` and `SKILLS` objects at the top of `script.js`. Add `repo` URLs for ThinkPlacement and Road to Wealth when ready.
-**Availability:** update `AVAILABILITY_STATUS` in `script.js`; it is shown in the hero and footer.
-**Contact details:** search `sgokulkumar75@gmail.com` and the LinkedIn/GitHub URLs in `index.html` and `script.js`.
-**Experience, volunteering, achievements text:** edit `index.html` directly.
+## Run locally
 
-**Test:** check 1440, 1280, 768, 390 and 320 px widths in browser dev tools; toggle theme; open the mobile menu; open each project's details; submit the form empty and filled; open and download the resume.
+From this directory, run:
 
-Nothing here is deployed or published.
+```powershell
+py -m http.server 8000
+```
+
+Then open `http://localhost:8000` in a browser. You can also open `index.html` directly, but a local server is recommended for consistent asset and PDF behavior.
+
+## Existing assets used
+
+- `assets/profile-photo.jpg` — profile portrait.
+- `assets/Gokul_Kumar_S_Resume.pdf` — existing resume, used by both view and download actions.
+- `assets/image.png` — existing ThinkPlacement homepage screenshot, displayed in a browser-style frame with click-to-enlarge.
+- `assets/saathi_1_welcome.png` and `assets/saathi_2_recommendations.png` — actual TNEA counselling project interface images, with click-to-enlarge previews.
+- `assets/favicon.png` — existing favicon.
+
+## Screenshots still needed
+
+The existing ThinkPlacement homepage screenshot is included as the main project image. The live application could not be reached from this environment to capture more screens, so its supporting gallery uses labeled placeholders rather than fabricated product screens. To complete it, add genuine screenshots of the student dashboard, learning interface, and mock assessment or analytics interface. No ThinkPlacement GitHub link is shown because a repository URL was not provided or verified.
+
+Road to Wealth uses a typographic cover explicitly labeled as a cover, not an application screenshot. No event photos or achievement certificate previews were supplied, so none are presented.
+
+## Interactions
+
+- Sticky navigation with active-section indication and responsive menu.
+- Light/dark theme toggle, with preference saved when browser storage is available.
+- Project detail dialogs and image preview for the real TNEA screenshots.
+- Reduced-motion support, reveal transitions, and back-to-top control.
+- Contact form validates fields and opens a prefilled `mailto:` message; it does not submit to a server.
+- View and download resume actions reference the original PDF filename.
+
+The original checkout and deployed site have not been changed by this preview.
