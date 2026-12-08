@@ -924,6 +924,14 @@ code {
   font-size: 10px;
 }
 
+.shot-caption-bar {
+  margin: 0;
+  padding: 2px 4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
 .shot-thumbs {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

@@ -60,6 +60,7 @@ function setupShotSwitchers() {
   $$("[data-gallery]").forEach(gallery => {
     const stageImg = $(".shot-zoom-btn img", gallery);
     const zoomBtn = $(".shot-zoom-btn", gallery);
+    const captionBar = $(".shot-caption-bar", gallery);
     const thumbs = $$(".shot-thumb", gallery);
     if (!stageImg || !zoomBtn || !thumbs.length) return;
 
@@ -73,6 +74,7 @@ function setupShotSwitchers() {
         stageImg.alt = alt;
         zoomBtn.dataset.zoomImage = src;
         zoomBtn.dataset.zoomCaption = caption;
+        if (captionBar) captionBar.textContent = caption;
 
         thumbs.forEach(btn => btn.classList.remove("is-active"));
         thumb.classList.add("is-active");
