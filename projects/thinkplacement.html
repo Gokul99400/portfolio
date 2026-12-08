@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <title>ThinkPlacement – Case Study | Gokul Kumar</title>
+  <meta name="description" content="System architecture, frontend and backend design, AI features, and real screenshots for ThinkPlacement — a full-stack placement preparation platform.">
+  <meta property="og:title" content="ThinkPlacement – Case Study | Gokul Kumar">
+  <meta property="og:description" content="Full-stack React, FastAPI, PostgreSQL, and AI-assisted placement preparation platform architecture and screenshots.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("portfolio-theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.dataset.theme = saved;
+      }
+    } catch {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Project navigation">
+      <a class="wordmark" href="../index.html">
+        <span class="wordmark-mark">GK</span>
+        <span>Gokul Kumar<span class="wordmark-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryMenu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="primaryMenu">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="#problem-solution">Problem &amp; Solution</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#engineering">Full-Stack &amp; AI</a>
+        <a href="#screenshots">Screenshots</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path>
+          </svg>
+        </button>
+        <a class="button button-primary button-sm" href="https://think-placement.vercel.app/" target="_blank" rel="noopener noreferrer">Live Website ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="page-width">
+        <a class="breadcrumb" href="../index.html#projects">← Back to Portfolio</a>
+        <p class="eyebrow">Project 02 · Full-Stack Placement Platform Case Study</p>
+        <h1>ThinkPlacement – Smart Placement Preparation Platform</h1>
+        <p class="detail-lead">
+          A full-stack learning and campus placement preparation platform designed around intentional, sequential mastery — combining conceptual video instruction, guided practice, strict fullscreen qualifying tests, progress tracking, and AI-assisted hints and explanations.
+        </p>
+
+        <div class="tech-stack" style="margin-bottom: 24px;">
+          <span>React</span>
+          <span>TypeScript</span>
+          <span>Vite</span>
+          <span>Tailwind CSS</span>
+          <span>FastAPI</span>
+          <span>Python</span>
+          <span>PostgreSQL</span>
+          <span>SQLAlchemy</span>
+          <span>Alembic</span>
+          <span>Docker</span>
+        </div>
+
+        <div class="project-cta">
+          <a class="button button-primary" href="https://think-placement.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Live Website ↗</a>
+          <span class="button button-ghost" style="cursor: default;">Source Repository: Private</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="problem-solution">
+      <p class="eyebrow">01 / Problem &amp; Solution</p>
+      <h2>Closing the gap between passive watching and exam readiness</h2>
+      <div class="two-col-cards">
+        <article class="info-card">
+          <h3>The Problem</h3>
+          <p>
+            Students preparing for campus placement aptitude rounds and competitive exams frequently watch long video playlists without testing comprehension under timed conditions, making it hard to spot weak topics or retain problem-solving techniques.
+          </p>
+        </article>
+        <article class="info-card">
+          <h3>The Solution</h3>
+          <p>
+            ThinkPlacement enforces a closed-loop workflow — <strong>Learn → Practice → Test → Improve</strong>. Modules unlock sequentially once students pass a strict fullscreen qualifying assessment (with anti-distraction tab-switch detection), while adaptive practice and AI-generated hints help turn recurring mistakes into strengths.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="architecture">
+      <p class="eyebrow">02 / System Architecture</p>
+      <h2>Full-stack separation across client, API, AI assistance, and database</h2>
+      <div class="arch-diagram">
+        <div class="arch-node">
+          <p class="eyebrow">Frontend</p>
+          <h4>React &amp; TypeScript</h4>
+          <ul>
+            <li>Vite + Tailwind CSS UI</li>
+            <li>Light &amp; dark theme support</li>
+            <li>Video &amp; guided practice flows</li>
+            <li>Fullscreen exam enforcement</li>
+          </ul>
+        </div>
+        <div class="arch-node">
+          <p class="eyebrow">API Layer</p>
+          <h4>FastAPI Backend</h4>
+          <ul>
+            <li>REST endpoints for modules</li>
+            <li>Assessment scoring &amp; gating</li>
+            <li>Question bank management</li>
+            <li>Student analytics endpoints</li>
+          </ul>
+        </div>
+        <div class="arch-node">
+          <p class="eyebrow">Intelligence</p>
+          <h4>AI &amp; Adaptive Logic</h4>
+          <ul>
+            <li>Weak-topic identification</li>
+            <li>Targeted question selection</li>
+            <li>AI-generated hints</li>
+            <li>Step-by-step explanations</li>
+          </ul>
+        </div>
+        <div class="arch-node">
+          <p class="eyebrow">Persistence</p>
+          <h4>PostgreSQL &amp; Ops</h4>
+          <ul>
+            <li>SQLAlchemy ORM models</li>
+            <li>Alembic schema migrations</li>
+            <li>User &amp; attempt history</li>
+            <li>Dockerized deployment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="engineering">
+      <p class="eyebrow">03 / Engineering Highlights</p>
+      <h2>Frontend, backend, and AI integration</h2>
+      <div class="two-col-cards">
+        <article class="info-card">
+          <h3>Frontend &amp; Backend Development</h3>
+          <ul>
+            <li>Built a responsive React + TypeScript interface styled with Tailwind CSS, supporting separate tracks for Campus Placements, Government Exams, and General Aptitude.</li>
+            <li>Designed FastAPI REST APIs backed by PostgreSQL, SQLAlchemy data models, and Alembic migrations for structured question banks, module progression, and assessment attempts.</li>
+            <li>Containerized backend services with Docker for reproducible development and deployment.</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3>AI &amp; Adaptive Learning Features</h3>
+          <ul>
+            <li>Adaptive practice engine that tracks student performance across topics to surface weak areas and select relevant follow-up questions.</li>
+            <li>AI-assisted hints and explanations integrated into practice workflows to help students understand formulas and reasoning rather than memorizing answers.</li>
+            <li>Structured mistake review loop connecting assessment outcomes back to targeted revision.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="screenshots">
+      <p class="eyebrow">04 / Application Gallery</p>
+      <h2>Real screenshots from the live platform</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/thinkplacement/04_dark_hero.png" data-zoom-caption="ThinkPlacement — Live dark mode landing screen showing Sequential Mastery and Strict Exam Verification">
+            <img src="../assets/thinkplacement/04_dark_hero.png" alt="ThinkPlacement live dark mode homepage" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Landing Hero &amp; Exam Verification Card</strong>
+            <small>Highlights sequential mastery progression and strict fullscreen assessment mode.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/thinkplacement/02_tracks.png" data-zoom-caption="ThinkPlacement — Preparation tracks for Government Exams, Campus Placements, and General Aptitude">
+            <img src="../assets/thinkplacement/02_tracks.png" alt="ThinkPlacement preparation tracks" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Role-Specific Preparation Tracks</strong>
+            <small>Dedicated tracks for Campus Placements, Government Exams, and General Aptitude.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/image.png" data-zoom-caption="ThinkPlacement — Learn, Practice, Test, Improve closed-loop methodology">
+            <img src="../assets/image.png" alt="ThinkPlacement 4-step learning cycle" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Learn → Practice → Test → Improve Cycle</strong>
+            <small>Four-stage workflow linking video concepts, guided practice, qualifying tests, and analytics.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/thinkplacement/05_modules.png" data-zoom-caption="ThinkPlacement — Sequential aptitude module catalog with 70% qualifying pass mark">
+            <img src="../assets/thinkplacement/05_modules.png" alt="ThinkPlacement structured aptitude modules" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Structured Aptitude Modules</strong>
+            <small>Covers Percentages, Profit &amp; Loss, Ratios, Time &amp; Work, Probability, and more.</small>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-pager">
+        <a class="button button-ghost" href="tnea-saarthi.html">← Previous Project: TNEA Saarthi</a>
+        <a class="button button-primary" href="../index.html#contact">Contact Gokul →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <span>© <span id="currentYear"></span> Gokul Kumar · ThinkPlacement Case Study</span>
+      <div class="footer-links">
+        <a href="https://think-placement.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        <a href="../index.html">Portfolio Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <dialog class="image-dialog" id="imageDialog" aria-label="Screenshot preview">
+    <button class="dialog-close" type="button" data-close-image aria-label="Close preview">×</button>
+    <img id="dialogImage" alt="">
+    <p id="imageCaption"></p>
+  </dialog>
+
+  <script src="../script.js"></script>
+</body>
+</html>

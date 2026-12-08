@@ -1,348 +1,641 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fb">
-  <title>S. Gokul Kumar — AI/ML &amp; Software Developer</title>
-  <meta name="description" content="S. Gokul Kumar is a third-year AI/ML student building intelligent applications and practical software products. Explore projects, experience, skills, and resume.">
-  <meta property="og:title" content="S. Gokul Kumar — AI/ML &amp; Software Developer">
-  <meta property="og:description" content="AI/ML student, software developer, and product builder based in Tamil Nadu, India.">
+  <meta name="theme-color" content="#080c14">
+  <title>Gokul Kumar — AI/ML Developer &amp; Python Developer</title>
+  <meta name="description" content="Portfolio of Gokul Kumar — third-year B.E. CSE (AI & ML) student, AI/ML Developer, and Python Developer building RAG systems, intelligent assistants, and full-stack software products.">
+  <meta property="og:title" content="Gokul Kumar — AI/ML Developer &amp; Python Developer">
+  <meta property="og:description" content="Building intelligent solutions for real-world problems with Python, RAG architectures, FastAPI, and React.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     try {
-      const savedTheme = localStorage.getItem("portfolio-theme");
-      if (savedTheme === "light" || savedTheme === "dark") {
-        document.documentElement.dataset.theme = savedTheme;
+      const saved = localStorage.getItem("portfolio-theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.dataset.theme = saved;
       }
     } catch {}
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   <header class="site-header">
     <nav class="nav-shell" aria-label="Primary navigation">
-      <a class="wordmark" href="#home" aria-label="S. Gokul Kumar, home"><span class="wordmark-mark">G</span><span>Gokul Kumar<span class="wordmark-period">.</span></span></a>
+      <a class="wordmark" href="#home" aria-label="Gokul Kumar home">
+        <span class="wordmark-mark">GK</span>
+        <span>Gokul Kumar<span class="wordmark-dot">.</span></span>
+      </a>
+
       <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryMenu">
-        <span></span><span></span>
+        <span></span>
+        <span></span>
       </button>
+
       <div class="nav-menu" id="primaryMenu">
-        <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="#resume">Resume</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </div>
+
       <div class="nav-actions">
-        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg>
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path>
+          </svg>
         </button>
-        <a class="button button-small button-dark" href="#contact">Hire me <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary button-sm" href="assets/Gokul_Kumar_S_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero page-width" id="home" aria-labelledby="heroTitle">
-      <div class="hero-copy">
-        <p class="eyebrow availability"><span class="availability-dot"></span> Open to internships &amp; job opportunities</p>
-        <p class="hero-role">AI/ML Developer <span>/</span> Software Developer</p>
-        <h1 id="heroTitle">Building intelligent solutions.<br><span>Creating products that matter.</span></h1>
-        <p class="hero-intro">I'm a third-year AI/ML student passionate about building intelligent applications, developing software products, and solving real-world problems with technology.</p>
-        <div class="hero-facts" aria-label="Education and location">
-          <span>Third-year AIML student</span>
-          <span>Sri Venkateswaraa College of Technology</span>
-          <span>Tamil Nadu, India</span>
+    <div class="hero-wrap">
+      <section class="hero page-width" id="home" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to AI/ML &amp; Software Engineering Internships
+          </div>
+
+          <p class="hero-name">Gokul Kumar</p>
+          <p class="hero-role">AI/ML Developer | Python Developer | Aspiring AI Engineer</p>
+
+          <h1 id="heroTitle">Building <span>Intelligent Solutions</span> for Real-World Problems.</h1>
+
+          <p class="hero-intro">
+            I'm a third-year AIML engineering student passionate about Python development, Artificial Intelligence, Generative AI and building practical software products.
+          </p>
+
+          <div class="hero-meta-strip" aria-label="Academic details">
+            <span>B.E. CSE (AI &amp; ML) · 3rd Year</span>
+            <span>Sri Venkateswaraa College of Technology</span>
+            <span>Tamil Nadu, India</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore My Projects ↓</a>
+            <a class="button button-secondary" href="assets/Gokul_Kumar_S_Resume.pdf" download>Download Resume ↓</a>
+            <a class="button button-ghost" href="#contact">Contact Me ↗</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Professional profiles">
+            <a class="social-pill" href="https://github.com/Gokul99400" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.2-.4-3.8 1.4a13.2 13.2 0 0 0-6.9 0C5.5 1.1 4.3 1.5 4.3 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.7V22"></path>
+              </svg>
+              github.com/Gokul99400
+            </a>
+            <a class="social-pill" href="https://www.linkedin.com/in/s-gokul-kumar/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2z"></path>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              linkedin.com/in/s-gokul-kumar
+            </a>
+          </div>
         </div>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
-          <a class="button button-outline" href="assets/Gokul_Kumar_S_Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-frame">
+              <img src="assets/profile-photo.jpg" alt="Portrait of Gokul Kumar" width="900" height="1124">
+            </div>
+            <div class="profile-caption">
+              <div>
+                <strong>S. Gokul Kumar</strong>
+                <small>AI/ML &amp; Full-Stack Builder</small>
+              </div>
+              <span class="profile-tag">CGPA 7.6</span>
+            </div>
+          </div>
         </div>
-        <div class="social-links" aria-label="Social profiles">
-          <a href="https://github.com/Gokul99400" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.2-.4-3.8 1.4a13.2 13.2 0 0 0-6.9 0C5.5 1.1 4.3 1.5 4.3 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.7V22"></path></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/s-gokul-kumar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2z"></path><circle cx="4" cy="4" r="2"></circle></svg>
-            LinkedIn
-          </a>
+      </section>
+    </div>
+
+    <section class="section page-width" id="about" aria-labelledby="aboutTitle">
+      <div class="about-grid">
+        <div class="about-summary-card">
+          <p class="eyebrow">01 / About Me</p>
+          <h2 id="aboutTitle">Engineering AI systems <span>grounded in real workflows.</span></h2>
+          <div class="about-facts">
+            <div class="about-fact-row">
+              <span>Degree</span>
+              <strong>B.E. CSE (AI &amp; ML)</strong>
+            </div>
+            <div class="about-fact-row">
+              <span>Institution</span>
+              <strong>Sri Venkateswaraa College of Technology</strong>
+            </div>
+            <div class="about-fact-row">
+              <span>Academic Year</span>
+              <strong>3rd Year (2024 – 2028)</strong>
+            </div>
+            <div class="about-fact-row">
+              <span>Primary Focus</span>
+              <strong>Python · RAG · FastAPI · React</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-narrative">
+          <p class="about-lead">
+            I'm an aspiring AI/ML developer focused on turning complex real-world problems into reliable, practical software applications.
+          </p>
+          <p>
+            Currently pursuing my third year in Computer Science and Engineering (Artificial Intelligence and Machine Learning) at Sri Venkateswaraa College of Technology, I spend my time building end-to-end systems in Python — combining data analysis, machine learning fundamentals, Retrieval-Augmented Generation (RAG), and modern web backends.
+          </p>
+          <p>
+            Rather than treating AI as a standalone demo, I enjoy designing applications where deterministic logic, clean data pipelines, and LLM integrations work together responsibly — from hybrid document retrieval and OCR workflows in TNEA Saarthi to full-stack assessment platforms like ThinkPlacement.
+          </p>
+          <p>
+            Through my data science internship at Tamizhan Skills and product development internship at FINNMIN, I've gained hands-on exposure to exploratory data analysis, prototype refinement, and translating user requirements into working software. I am actively seeking AI/ML or software development internships where I can contribute to production engineering teams.
+          </p>
+
+          <div class="focus-pills" aria-label="Core areas of interest">
+            <span>Python Engineering</span>
+            <span>RAG Architectures</span>
+            <span>LLM Applications</span>
+            <span>Data Analysis</span>
+            <span>FastAPI &amp; React</span>
+          </div>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="portrait-frame">
-          <img src="assets/profile-photo.jpg" alt="Portrait of S. Gokul Kumar" width="900" height="1124">
-          <span class="portrait-index">01 <span>/</span> 04</span>
-        </div>
-        <div class="visual-note"><span class="note-line"></span><span>Curious by nature.<br>Product-minded by choice.</span></div>
-        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
-        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-      </div>
-      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
     </section>
 
-    <section class="section page-width about-section" id="about" aria-labelledby="aboutTitle">
-      <div class="section-heading">
-        <p class="eyebrow section-number">01 <span>/</span> About</p>
-        <h2 id="aboutTitle">Technology with<br><span>purpose and possibility.</span></h2>
-      </div>
-      <div class="about-content">
-        <p class="about-lead">I’m a third-year Artificial Intelligence and Machine Learning student who enjoys turning practical problems into useful digital experiences.</p>
-        <p>From exploring AI-powered applications to contributing to software products, I’m interested in the full journey: understanding a need, shaping an idea, and building something people can use. My experience includes MVP and platform development, data-driven recommendations, and product-focused projects.</p>
-        <div class="about-bottom">
-          <span class="eyebrow">Currently interested in</span>
-          <div class="interest-list"><span>Artificial intelligence</span><span>Machine learning</span><span>Software products</span><span>Data-driven applications</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section page-width skills-section" id="skills" aria-labelledby="skillsTitle">
-      <div class="section-topline">
+    <section class="section page-width" id="skills" aria-labelledby="skillsTitle">
+      <div class="section-header">
         <div>
-          <p class="eyebrow section-number">02 <span>/</span> Toolkit</p>
-          <h2 id="skillsTitle">Tools I use to<br><span>make things work.</span></h2>
+          <p class="eyebrow">02 / Technical Skills</p>
+          <h2 id="skillsTitle">Core technologies &amp; <span>engineering stack.</span></h2>
         </div>
-        <p class="section-aside">A growing toolkit across intelligent systems, data, and end-to-end software development.</p>
+        <p class="section-subtitle">Tools and frameworks I use across Python backends, data workflows, AI applications, and full-stack web interfaces.</p>
       </div>
-      <div class="skill-grid" id="skillGrid" aria-live="polite"></div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-card-top">
+            <h3>Programming</h3>
+            <span class="skill-index">01</span>
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-top">
+            <h3>Data Science</h3>
+            <span class="skill-index">02</span>
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Data Analysis</span>
+            <span class="skill-tag">Machine Learning Fundamentals</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">Matplotlib &amp; Seaborn</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-top">
+            <h3>AI Development</h3>
+            <span class="skill-index">03</span>
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Generative AI</span>
+            <span class="skill-tag">Large Language Models</span>
+            <span class="skill-tag">Retrieval-Augmented Generation</span>
+            <span class="skill-tag">AI Application Development</span>
+            <span class="skill-tag">ChromaDB &amp; BM25</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-top">
+            <h3>Backend and Frontend</h3>
+            <span class="skill-index">04</span>
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Streamlit</span>
+            <span class="skill-tag">SQLAlchemy</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-top">
+            <h3>Database and Tools</h3>
+            <span class="skill-index">05</span>
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Alembic</span>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="section project-section" id="projects" aria-labelledby="projectsTitle">
+    <section class="projects-band" id="projects" aria-labelledby="projectsTitle">
       <div class="page-width">
-        <div class="section-topline projects-heading">
+        <div class="section-header">
           <div>
-            <p class="eyebrow section-number">03 <span>/</span> Selected work</p>
-            <h2 id="projectsTitle">Projects with<br><span>real-world intent.</span></h2>
+            <p class="eyebrow">03 / Featured Projects</p>
+            <h2 id="projectsTitle">Two flagship builds, <span>shipped end to end.</span></h2>
           </div>
-          <p class="section-aside">A closer look at products and experiments built around learning, decision-making, and everyday needs.</p>
+          <p class="section-subtitle">Click any screenshot to inspect it full-size, or open the dedicated architecture case study for each project.</p>
         </div>
 
-        <article class="project-feature project-think" aria-labelledby="thinkTitle">
-          <div class="project-visual think-visual">
-            <div class="project-visual-top"><span>FEATURED PROJECT</span><span>01 — 03</span></div>
-            <div class="browser-frame">
-              <div class="browser-chrome" aria-hidden="true"><span></span><span></span><span></span><small>think-placement.vercel.app</small></div>
-              <button class="screenshot-button think-main-shot" type="button" data-image="assets/image.png" data-caption="ThinkPlacement homepage — existing project screenshot showing the Learn, Practice, Test, Improve learning workflow">
-                <img src="assets/image.png" alt="ThinkPlacement application homepage with its Learn, Practice, Test, Improve learning workflow" width="1891" height="917">
-                <span class="image-zoom" aria-hidden="true">↗</span>
-              </button>
+        <div class="project-stack">
+          <!-- PROJECT 01: TNEA Saarthi (Highest visual priority) -->
+          <article class="project-card is-primary" aria-labelledby="saarthiTitle">
+            <div class="project-media" data-gallery="saarthi">
+              <div class="project-media-header">
+                <span class="project-badge">Project 01 · Flagship AI System</span>
+                <span class="live-pill">Live on Streamlit</span>
+              </div>
+
+              <div class="shot-stage">
+                <div class="shot-chrome" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>tnea-counselling.streamlit.app</span>
+                </div>
+                <button class="shot-zoom-btn" type="button" data-zoom-image="assets/tnea/01_homepage.png" data-zoom-caption="TNEA Saarthi — Welcome screen with guided counselling launch, quick-edit preferences, and marksheet upload">
+                  <img src="assets/tnea/01_homepage.png" alt="TNEA Saarthi welcome screen showing student profile sidebar, marksheet upload, and guided counselling actions" width="1440" height="900">
+                  <span class="zoom-badge">Enlarge ↗</span>
+                </button>
+              </div>
+
+              <div class="shot-thumbs" role="group" aria-label="TNEA Saarthi screenshots">
+                <button class="shot-thumb is-active" type="button" data-src="assets/tnea/01_homepage.png" data-alt="TNEA Saarthi welcome and sidebar interface" data-caption="TNEA Saarthi — Welcome interface with guided counselling &amp; marksheet upload">
+                  <img src="assets/tnea/01_homepage.png" alt="">
+                  <span>Home &amp; Chat</span>
+                </button>
+                <button class="shot-thumb" type="button" data-src="assets/tnea/03_cutoff_calculator.png" data-alt="TNEA Saarthi interactive cutoff calculation workflow" data-caption="TNEA Saarthi — Step-by-step cutoff calculation (Maths + Physics/2 + Chemistry/2)">
+                  <img src="assets/tnea/03_cutoff_calculator.png" alt="">
+                  <span>Cutoff Math</span>
+                </button>
+                <button class="shot-thumb" type="button" data-src="assets/tnea/04_college_discovery.png" data-alt="TNEA Saarthi college recommendations with cutoff differences" data-caption="TNEA Saarthi — College recommendations filtered by cutoff, community, district, and branch">
+                  <img src="assets/tnea/04_college_discovery.png" alt="">
+                  <span>Colleges</span>
+                </button>
+                <button class="shot-thumb" type="button" data-src="assets/tnea/05_eligibility.png" data-alt="TNEA Saarthi official 2026 brochure RAG citations" data-caption="TNEA Saarthi — Official TNEA 2026 brochure RAG retrieval with section &amp; page citations">
+                  <img src="assets/tnea/05_eligibility.png" alt="">
+                  <span>RAG Citations</span>
+                </button>
+              </div>
             </div>
-            <p class="visual-disclaimer">Existing ThinkPlacement homepage screenshot · select to enlarge.</p>
+
+            <div class="project-body">
+              <p class="eyebrow">AI Counselling · Hybrid RAG · Deterministic Ranking</p>
+              <h3 id="saarthiTitle">TNEA Saarthi – AI-Powered Engineering Counselling Assistant</h3>
+              <p class="project-desc">
+                An AI-powered engineering admission counselling assistant helping Tamil Nadu students navigate TNEA cutoff calculations, eligibility rules, community and district filters, and college preferences — engineered so deterministic Python drives all math and rankings while Hybrid RAG retrieves grounded answers from official TNEA documents.
+              </p>
+
+              <ul class="feature-highlights">
+                <li>TNEA cutoff calculation &amp; PDF/OCR marksheet parsing</li>
+                <li>Community &amp; 38-district college filtering</li>
+                <li>4-tier progressive zero-match fallback</li>
+                <li>Official brochure RAG (ChromaDB + BM25)</li>
+                <li>Side-by-side college comparison &amp; links</li>
+                <li>Student-friendly multi-turn guidance</li>
+              </ul>
+
+              <div class="tech-stack" aria-label="Verified TNEA Saarthi technologies">
+                <span>Python</span>
+                <span>Streamlit</span>
+                <span>Pandas</span>
+                <span>ChromaDB</span>
+                <span>BM25</span>
+                <span>Sentence Transformers</span>
+                <span>PyMuPDF &amp; OCR</span>
+                <span>OpenRouter LLM</span>
+                <span>Docker</span>
+              </div>
+
+              <div class="project-cta">
+                <a class="button button-primary" href="projects/tnea-saarthi.html">Case Study &amp; Architecture →</a>
+                <a class="button button-secondary" href="https://tnea-counselling.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+                <a class="button button-ghost" href="https://github.com/Gokul99400/tnea_final" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: ThinkPlacement -->
+          <article class="project-card" aria-labelledby="thinkTitle">
+            <div class="project-media" data-gallery="think">
+              <div class="project-media-header">
+                <span class="project-badge">Project 02 · Full-Stack Platform</span>
+                <span class="live-pill">Live on Vercel</span>
+              </div>
+
+              <div class="shot-stage">
+                <div class="shot-chrome" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>think-placement.vercel.app</span>
+                </div>
+                <button class="shot-zoom-btn" type="button" data-zoom-image="assets/thinkplacement/04_dark_hero.png" data-zoom-caption="ThinkPlacement — Live dark mode landing view showcasing sequential mastery and strict exam verification">
+                  <img src="assets/thinkplacement/04_dark_hero.png" alt="ThinkPlacement live dark mode homepage showing sequential mastery progression and strict fullscreen exam verification" width="1440" height="900">
+                  <span class="zoom-badge">Enlarge ↗</span>
+                </button>
+              </div>
+
+              <div class="shot-thumbs" role="group" aria-label="ThinkPlacement screenshots">
+                <button class="shot-thumb is-active" type="button" data-src="assets/thinkplacement/04_dark_hero.png" data-alt="ThinkPlacement dark mode hero and exam security overview" data-caption="ThinkPlacement — Live homepage highlighting sequential mastery and strict fullscreen assessment">
+                  <img src="assets/thinkplacement/04_dark_hero.png" alt="">
+                  <span>Overview</span>
+                </button>
+                <button class="shot-thumb" type="button" data-src="assets/thinkplacement/02_tracks.png" data-alt="ThinkPlacement preparation tracks for Government Exams, Campus Placements, and General Aptitude" data-caption="ThinkPlacement — Preparation tracks tailored for Campus Placements, Government Exams, and General Aptitude">
+                  <img src="assets/thinkplacement/02_tracks.png" alt="">
+                  <span>Exam Tracks</span>
+                </button>
+                <button class="shot-thumb" type="button" data-src="assets/image.png" data-alt="ThinkPlacement Learn, Practice, Test, Improve cycle" data-caption="ThinkPlacement — Closed-loop Learn, Practice, Test, and Improve methodology">
+                  <img src="assets/image.png" alt="">
+                  <span>4-Step Cycle</span>
+                </button>
+                <button class="shot-thumb" type="button" data-src="assets/thinkplacement/05_modules.png" data-alt="ThinkPlacement structured aptitude modules grid" data-caption="ThinkPlacement — Module progression across Percentages, Profit &amp; Loss, Ratios, Time &amp; Work, and Reasoning">
+                  <img src="assets/thinkplacement/05_modules.png" alt="">
+                  <span>Modules</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="eyebrow">EdTech · FastAPI · React &amp; PostgreSQL</p>
+              <h3 id="thinkTitle">ThinkPlacement – Smart Placement Preparation Platform</h3>
+              <p class="project-desc">
+                A full-stack placement and aptitude preparation platform built around intentional, closed-loop learning — combining video instruction, guided practice, strict fullscreen qualifying tests, adaptive weak-topic recommendations, and AI-assisted hints and explanations.
+              </p>
+
+              <ul class="feature-highlights">
+                <li>Structured sequential learning modules</li>
+                <li>Video-based conceptual instruction</li>
+                <li>Interactive practice &amp; weak-topic targeting</li>
+                <li>Strict fullscreen qualifying assessments</li>
+                <li>Student progress tracking &amp; analytics</li>
+                <li>Question management &amp; AI hints</li>
+              </ul>
+
+              <div class="tech-stack" aria-label="ThinkPlacement technologies">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>FastAPI</span>
+                <span>Python</span>
+                <span>PostgreSQL</span>
+                <span>SQLAlchemy</span>
+                <span>Alembic</span>
+                <span>Tailwind CSS</span>
+                <span>Docker</span>
+              </div>
+
+              <div class="project-cta">
+                <a class="button button-primary" href="projects/thinkplacement.html">Case Study &amp; Architecture →</a>
+                <a class="button button-secondary" href="https://think-placement.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section page-width" id="experience" aria-labelledby="experienceTitle">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">04 / Internship Experience</p>
+          <h2 id="experienceTitle">Industry exposure in <span>product &amp; data.</span></h2>
+        </div>
+        <p class="section-subtitle">Hands-on internships spanning MVP product engineering and applied data analysis.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <p class="eyebrow">Product Development</p>
+              <h3>FINNMIN – Product Development Intern</h3>
+              <p class="timeline-org">FinnMin Edutech Pvt Ltd · Chennai, Tamil Nadu (Incubated by STPI FinBlue, MeitY)</p>
+            </div>
+            <span class="timeline-date">June 2026 – August 2026</span>
           </div>
-          <div class="project-copy">
-            <div class="project-meta"><span class="project-type">AI · Education · Career readiness</span><span class="status-pill"><i></i> Live</span></div>
-            <h3 id="thinkTitle">ThinkPlacement</h3>
-            <p class="project-description">An AI-powered learning and placement preparation platform that helps students build technical knowledge, practice their skills, and prepare for placement opportunities.</p>
-            <div class="project-detail-pair">
-              <div><span class="eyebrow">The opportunity</span><p>Students need a more structured way to learn, practice, and understand their progress as they prepare for placements.</p></div>
-              <div><span class="eyebrow">Platform focus</span><p>AI-assisted learning, adaptive practice, mock assessments, and progress insights in one student-focused experience.</p></div>
+          <ul class="timeline-points">
+            <li>Gained practical product development exposure working on MVP web application prototypes and individual application features.</li>
+            <li>Contributed to research, analysis, and finance-related decision insights to support student-focused product flows.</li>
+            <li>Worked through end-to-end product workflows, user journeys, and translating product requirements into working prototypes.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <p class="eyebrow">Data Science &amp; Analytics</p>
+              <h3>Tamizhan Skills – Data Science Intern</h3>
+              <p class="timeline-org">Tamizhan Skills · Remote</p>
             </div>
-            <div class="tech-list" aria-label="Technologies"><span>Python</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>Vite</span><span>Tailwind CSS</span></div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://think-placement.vercel.app/" target="_blank" rel="noopener noreferrer">Visit live demo <span aria-hidden="true">↗</span></a>
-              <button class="button button-outline project-details" type="button" data-project="think">Explore project <span aria-hidden="true">＋</span></button>
-            </div>
+            <span class="timeline-date">December 2025 – January 2026</span>
+          </div>
+          <ul class="timeline-points">
+            <li>Cleaned and preprocessed structured datasets using Python, Pandas, and Excel.</li>
+            <li>Performed exploratory data analysis (EDA) to identify meaningful patterns across datasets.</li>
+            <li>Prepared analytical dashboards and visual reports to communicate findings clearly.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section page-width" id="education" aria-labelledby="educationTitle">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">05 / Education &amp; Credentials</p>
+          <h2 id="educationTitle">Academic foundation &amp; <span>certifications.</span></h2>
+        </div>
+      </div>
+
+      <div class="edu-cert-grid">
+        <article class="edu-card" aria-labelledby="eduHeading">
+          <span class="edu-badge">Currently Pursuing 3rd Year</span>
+          <h3 id="eduHeading">Sri Venkateswaraa College of Technology</h3>
+          <p class="edu-degree">B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning)</p>
+          <p class="project-desc" style="margin-bottom: 16px;">
+            Affiliated to Anna University, Chennai · Focused on Artificial Intelligence, Machine Learning, Data Structures, Database Systems, and Python software engineering.
+          </p>
+          <div class="edu-meta">
+            <span>Duration: Sep 2024 – Expected May 2028</span>
+            <span>CGPA: 7.6</span>
+            <span>Tamil Nadu, India</span>
           </div>
         </article>
 
-        <div class="screenshot-gallery" aria-labelledby="thinkGalleryTitle">
-          <div class="gallery-heading">
-            <div><p class="eyebrow">Product gallery</p><h3 id="thinkGalleryTitle">More product views</h3></div>
-            <p>The existing homepage image is shown above. The live app could not be reached here to capture the other screens.</p>
-          </div>
-          <div class="missing-shot-grid missing-shot-grid-three">
-            <div class="missing-shot"><span class="missing-icon" aria-hidden="true">▦</span><span>Student dashboard</span><small>Genuine screenshot needed</small></div>
-            <div class="missing-shot"><span class="missing-icon" aria-hidden="true">⌘</span><span>Learning interface</span><small>Genuine screenshot needed</small></div>
-            <div class="missing-shot"><span class="missing-icon" aria-hidden="true">◷</span><span>Assessment &amp; analytics</span><small>Genuine screenshot needed</small></div>
+        <div class="cert-panel" id="certifications">
+          <p class="eyebrow">Certifications &amp; Recognition</p>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div>
+                <strong>NPTEL — Python for Data Science</strong>
+                <small>Data analysis, Pandas, and scientific Python foundations</small>
+              </div>
+              <span class="cert-tag">2025</span>
+            </div>
+            <div class="cert-item">
+              <div>
+                <strong>IBM — AI Fundamentals</strong>
+                <small>Core Artificial Intelligence &amp; Machine Learning concepts</small>
+              </div>
+              <span class="cert-tag">Credential</span>
+            </div>
+            <div class="cert-item">
+              <div>
+                <strong>C Programming Certificate</strong>
+                <small>Structured programming and algorithmic problem solving</small>
+              </div>
+              <span class="cert-tag">Credential</span>
+            </div>
+            <div class="cert-item">
+              <div>
+                <strong>Best Student Award</strong>
+                <small>Academic and overall student excellence recognition</small>
+              </div>
+              <span class="cert-tag">2023</span>
+            </div>
           </div>
         </div>
-
-        <article class="project-feature project-saathi" aria-labelledby="tneaTitle">
-          <div class="project-visual saathi-visual">
-            <div class="project-visual-top"><span>AI &amp; DATA</span><span>02 — 03</span></div>
-            <button class="screenshot-button" type="button" data-image="assets/saathi_2_recommendations.png" data-caption="Saathi — recommendations interface using TNEA cutoff data">
-              <img src="assets/saathi_2_recommendations.png" alt="Saathi interface presenting college recommendations from TNEA cutoff data" loading="lazy" width="2560" height="2000">
-              <span class="image-zoom" aria-hidden="true">↗</span>
-            </button>
-            <div class="saathi-secondary">
-              <button class="screenshot-button" type="button" data-image="assets/saathi_1_welcome.png" data-caption="Saathi — welcome and conversation interface">
-                <img src="assets/saathi_1_welcome.png" alt="Saathi welcome interface for conversational TNEA counselling" loading="lazy" width="2560" height="2000">
-                <span class="image-zoom" aria-hidden="true">↗</span>
-              </button>
-              <span>Actual project interface · select to enlarge</span>
-            </div>
-          </div>
-          <div class="project-copy">
-            <div class="project-meta"><span class="project-type">AI · Data · Student support</span><span class="status-pill status-neutral">Project</span></div>
-            <h3 id="tneaTitle">TNEA AI Counselling Assistant</h3>
-            <p class="project-description">An AI-powered counselling assistant helping students explore engineering admission possibilities through TNEA cutoff data.</p>
-            <div class="project-detail-pair">
-              <div><span class="eyebrow">The opportunity</span><p>Make large cutoff datasets easier to explore when comparing engineering colleges and branches.</p></div>
-              <div><span class="eyebrow">How it works</span><p>Pandas filtering drives recommendations and rankings; the LLM supports conversation and intent extraction.</p></div>
-            </div>
-            <div class="tech-list" aria-label="Technologies"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>Cutoff data</span><span>LLM integration</span></div>
-            <div class="project-actions">
-              <a class="button button-dark" href="https://github.com/Gokul99400/tnea_final" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-              <button class="button button-outline project-details" type="button" data-project="tnea">Explore project <span aria-hidden="true">＋</span></button>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-feature project-wealth" aria-labelledby="wealthTitle">
-          <div class="project-visual wealth-visual">
-            <div class="project-visual-top"><span>LEARNING THROUGH PLAY</span><span>03 — 03</span></div>
-            <div class="wealth-cover" aria-label="Typographic project cover, not a product screenshot">
-              <span class="wealth-small">A LITTLE MORE FINANCIALLY</span>
-              <strong>ROAD<br>TO <em>WEALTH</em></strong>
-              <span class="wealth-foot">MONEY SMARTS, MADE PLAYFUL <span>✳</span></span>
-              <span class="wealth-orbit" aria-hidden="true"></span>
-            </div>
-            <p class="visual-disclaimer">Typographic project cover — not an application screenshot.</p>
-          </div>
-          <div class="project-copy">
-            <div class="project-meta"><span class="project-type">EdTech · Game development</span><span class="status-pill status-neutral">In development</span></div>
-            <h3 id="wealthTitle">Road to Wealth</h3>
-            <p class="project-description">An interactive educational game designed to help students learn financial literacy and better understand money management.</p>
-            <div class="project-detail-pair">
-              <div><span class="eyebrow">The opportunity</span><p>Introduce financial concepts through an approachable and engaging learning experience for students.</p></div>
-              <div><span class="eyebrow">In development</span><p>Interactive game board, financial quizzes, learning activities, wealth tracking, and knowledge points. Multiplayer functionality is in progress.</p></div>
-            </div>
-            <div class="tech-list" aria-label="Technologies"><span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Framer Motion</span><span>Socket.IO</span></div>
-            <div class="project-actions"><button class="button button-outline project-details" type="button" data-project="wealth">Explore project <span aria-hidden="true">＋</span></button></div>
-          </div>
-        </article>
       </div>
     </section>
 
-    <section class="section page-width experience-section" id="experience" aria-labelledby="experienceTitle">
-      <div class="section-topline">
-        <div><p class="eyebrow section-number">04 <span>/</span> Experience</p><h2 id="experienceTitle">Learning by<br><span>building with others.</span></h2></div>
-        <p class="section-aside">Practical exposure to product development, platform design, analytics, and collaborative event operations.</p>
-      </div>
-      <div class="experience-list">
-        <article class="experience-item">
-          <div class="experience-date"><span>JUN — AUG 2026</span><span class="experience-marker"></span></div>
-          <div class="experience-body">
-            <div class="experience-title"><div><p class="eyebrow">FinnMin</p><h3>Product Development Intern</h3></div><span class="experience-kind">Internship</span></div>
-            <div class="contribution-grid">
-              <div><span class="contribution-no">01</span><h4>MVP development</h4><p>Contributed to building the platform MVP and translating product requirements into working features.</p></div>
-              <div><span class="contribution-no">02</span><h4>Platform design</h4><p>Contributed to platform design, user-facing components, and improving product structure and experience.</p></div>
-              <div><span class="contribution-no">03</span><h4>Financial literacy games</h4><p>Developed interactive financial literacy games designed to make money concepts engaging for students.</p></div>
-            </div>
-          </div>
-        </article>
-        <article class="experience-item">
-          <div class="experience-date"><span>DEC 2025 — JAN 2026</span><span class="experience-marker"></span></div>
-          <div class="experience-body">
-            <div class="experience-title"><div><p class="eyebrow">Tamizhan Skills · Remote</p><h3>Data Science &amp; Analytics Intern</h3></div><span class="experience-kind">Internship</span></div>
-            <p class="experience-summary">Participated in internship activities, gaining exposure to data analysis, problem-solving, and data-driven workflows.</p>
-          </div>
-        </article>
-      </div>
-
-      <div class="volunteer-section" id="volunteering">
-        <div class="volunteer-heading"><div><p class="eyebrow section-number">Alongside experience</p><h3>Hackathon volunteering<br><span>&amp; event operations</span></h3></div><p class="section-aside">FinnMin · Hackathon Volunteer</p></div>
-        <div class="volunteer-grid">
-          <article class="volunteer-card"><span class="volunteer-symbol" aria-hidden="true">↔</span><span class="contribution-no">01 / PEOPLE</span><h4>Crowd management</h4><p>Supported crowd movement and participant coordination to help maintain an organized event environment.</p></article>
-          <article class="volunteer-card"><span class="volunteer-symbol" aria-hidden="true">◷</span><span class="contribution-no">02 / SCHEDULE</span><h4>Time management</h4><p>Supported session timing and schedule coordination so event activities could progress on time.</p></article>
-          <article class="volunteer-card"><span class="volunteer-symbol" aria-hidden="true">↗</span><span class="contribution-no">03 / WELCOME</span><h4>Registration desk</h4><p>Assisted attendees and supported participant registration and coordination at the event desk.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section page-width recognition-section" id="recognition" aria-labelledby="recognitionTitle">
-      <div class="section-topline">
-        <div><p class="eyebrow section-number">05 <span>/</span> Recognition</p><h2 id="recognitionTitle">Milestones along<br><span>the way.</span></h2></div>
-      </div>
-      <div class="recognition-list">
-        <article><span>01</span><h3>Stream Hackathon</h3><p>Finalist</p><b aria-hidden="true">↗</b></article>
-        <article><span>02</span><h3>Smart India Hackathon</h3><p>Internal round qualifier</p><b aria-hidden="true">↗</b></article>
-        <article><span>03</span><h3>Best Student Award</h3><p>2023</p><b aria-hidden="true">↗</b></article>
-        <article><span>04</span><h3>NPTEL Python for Data Science</h3><p>Certificate</p><b aria-hidden="true">↗</b></article>
-      </div>
-    </section>
-
-    <section class="section page-width education-section" id="education" aria-labelledby="educationTitle">
-      <div class="education-label"><p class="eyebrow section-number">06 <span>/</span> Education</p><h2 id="educationTitle">Where I'm<br><span>learning next.</span></h2></div>
-      <article class="education-card">
-        <div class="education-icon" aria-hidden="true">SV</div>
-        <div><p class="eyebrow">Anna University · Tamil Nadu, India</p><h3>Sri Venkateswaraa College of Technology</h3><p>Artificial Intelligence and Machine Learning</p></div>
-        <div class="education-year"><span>THIRD YEAR</span><strong>2028</strong><small>Expected graduation</small></div>
-      </article>
-    </section>
-
-    <section class="resume-band" id="resume" aria-labelledby="resumeTitle">
+    <section class="resume-band" aria-labelledby="resumeTitle">
       <div class="page-width resume-inner">
-        <div><p class="eyebrow">A closer look</p><h2 id="resumeTitle">The details, in one place.</h2><p>Explore my background, technical skills, experience, and project work.</p></div>
+        <div>
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h2 id="resumeTitle">Review my full resume in one click.</h2>
+          <p>Includes academic background, internships, projects, and verified technical skills.</p>
+        </div>
         <div class="resume-actions">
-          <a class="button button-light" href="assets/Gokul_Kumar_S_Resume.pdf" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a>
-          <a class="button button-light-outline" href="assets/Gokul_Kumar_S_Resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="assets/Gokul_Kumar_S_Resume.pdf" target="_blank" rel="noopener">View Resume ↗</a>
+          <a class="button button-secondary" href="assets/Gokul_Kumar_S_Resume.pdf" download>Download PDF ↓</a>
         </div>
       </div>
     </section>
 
-    <section class="section page-width contact-section" id="contact" aria-labelledby="contactTitle">
-      <div class="contact-intro">
-        <p class="eyebrow section-number">07 <span>/</span> Get in touch</p>
-        <h2 id="contactTitle">Let's build something<br><span>meaningful.</span></h2>
-        <p>I'm open to relevant internship and job opportunities in AI/ML, Software Development, Python, and Data Science. I'm interested in contributing to practical products and working with innovative teams.</p>
-        <div class="contact-links">
-          <a href="mailto:sgokulkumar75@gmail.com"><span>Email</span><strong>sgokulkumar75@gmail.com</strong><b aria-hidden="true">↗</b></a>
-          <a href="https://www.linkedin.com/in/s-gokul-kumar/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/s-gokul-kumar</strong><b aria-hidden="true">↗</b></a>
-          <a href="https://github.com/Gokul99400" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/Gokul99400</strong><b aria-hidden="true">↗</b></a>
-          <div><span>Location</span><strong>Tamil Nadu, India</strong></div>
+    <section class="section page-width" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">06 / Contact</p>
+          <h2 id="contactTitle">Let's Build Something <span>Meaningful.</span></h2>
+          <p>
+            I'm actively looking for AI/ML, Python, Data Science, and Software Development internship opportunities. Reach out directly via email, connect on LinkedIn, or send a note using the form.
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-row">
+              <a href="mailto:sgokulkumar75@gmail.com" style="text-decoration: none; flex: 1;">
+                <small>Email</small>
+                <strong>sgokulkumar75@gmail.com</strong>
+              </a>
+              <button class="copy-btn" id="copyEmailBtn" type="button" data-email="sgokulkumar75@gmail.com">Copy</button>
+            </div>
+
+            <a class="channel-row" href="https://github.com/Gokul99400" target="_blank" rel="noopener noreferrer">
+              <div>
+                <small>GitHub</small>
+                <strong>github.com/Gokul99400</strong>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a class="channel-row" href="https://www.linkedin.com/in/s-gokul-kumar/" target="_blank" rel="noopener noreferrer">
+              <div>
+                <small>LinkedIn</small>
+                <strong>linkedin.com/in/s-gokul-kumar</strong>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <p class="eyebrow">Send a Message</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="contactName">Your Name</label>
+              <input id="contactName" name="name" type="text" autocomplete="name" placeholder="Recruiter or Founder Name" required aria-describedby="nameError">
+              <small class="field-error" id="nameError"></small>
+            </div>
+            <div class="field">
+              <label for="contactEmail">Your Email</label>
+              <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@company.com" required aria-describedby="emailError">
+              <small class="field-error" id="emailError"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contactSubject">Subject</label>
+            <input id="contactSubject" name="subject" type="text" placeholder="Internship / Collaboration Opportunity" required aria-describedby="subjectError">
+            <small class="field-error" id="subjectError"></small>
+          </div>
+
+          <div class="field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="4" minlength="10" placeholder="Tell me about the role, team, or project..." required aria-describedby="messageError"></textarea>
+            <small class="field-error" id="messageError"></small>
+          </div>
+
+          <button class="button button-primary" type="submit" style="width: 100%;">Open Email Draft ↗</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite">
+            Submits via your local email app to sgokulkumar75@gmail.com.
+          </p>
+        </form>
       </div>
-      <form class="contact-form" id="contactForm" novalidate>
-        <p class="eyebrow">Send a note</p>
-        <label for="contactName">Your name</label>
-        <input id="contactName" name="name" autocomplete="name" required aria-describedby="nameError">
-        <small class="field-error" id="nameError"></small>
-        <label for="contactEmail">Email address</label>
-        <input id="contactEmail" name="email" type="email" autocomplete="email" required aria-describedby="emailError">
-        <small class="field-error" id="emailError"></small>
-        <label for="contactSubject">Subject</label>
-        <input id="contactSubject" name="subject" required aria-describedby="subjectError">
-        <small class="field-error" id="subjectError"></small>
-        <label for="contactMessage">How can we work together?</label>
-        <textarea id="contactMessage" name="message" rows="4" minlength="10" required aria-describedby="messageError"></textarea>
-        <small class="field-error" id="messageError"></small>
-        <button class="button button-primary" type="submit">Continue to email <span aria-hidden="true">↗</span></button>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite">This form opens your email app; it does not send data to a server.</p>
-      </form>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="page-width footer-inner">
-      <a class="wordmark" href="#home"><span class="wordmark-mark">G</span><span>Gokul Kumar<span class="wordmark-period">.</span></span></a>
-      <p>AI/ML Developer <span>·</span> Software Developer <span>·</span> Tamil Nadu, India</p>
-      <a class="footer-top" href="#home">Back to top ↑</a>
-      <small>© <span id="currentYear"></span> S. Gokul Kumar</small>
+      <span>© <span id="currentYear"></span> Gokul Kumar · AI/ML &amp; Python Developer</span>
+      <div class="footer-links">
+        <a href="projects/tnea-saarthi.html">TNEA Saarthi</a>
+        <a href="projects/thinkplacement.html">ThinkPlacement</a>
+        <a href="https://github.com/Gokul99400" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/s-gokul-kumar/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </div>
   </footer>
 
-  <button class="back-to-top icon-button" id="backToTop" type="button" aria-label="Back to top">↑</button>
-  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
-    <button class="dialog-close icon-button" type="button" data-close-dialog aria-label="Close project details">×</button>
-    <p class="eyebrow" id="dialogCategory"></p>
-    <h2 id="dialogTitle"></h2>
-    <div id="dialogBody"></div>
-  </dialog>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
   <dialog class="image-dialog" id="imageDialog" aria-label="Project screenshot preview">
-    <button class="dialog-close icon-button" type="button" data-close-image aria-label="Close image preview">×</button>
-    <img id="dialogImage" src="" alt="">
+    <button class="dialog-close" type="button" data-close-image aria-label="Close preview">×</button>
+    <img id="dialogImage" alt="">
     <p id="imageCaption"></p>
   </dialog>
+
   <script src="script.js"></script>
 </body>
 </html>

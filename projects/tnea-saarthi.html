@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <title>TNEA Saarthi – Case Study | Gokul Kumar</title>
+  <meta name="description" content="System architecture, features, and verified screenshots for TNEA Saarthi — an AI-powered engineering counselling assistant with hybrid RAG and deterministic Python ranking.">
+  <meta property="og:title" content="TNEA Saarthi – Case Study | Gokul Kumar">
+  <meta property="og:description" content="System architecture, deterministic Python ranking, hybrid RAG pipeline, and real screenshots for TNEA Saarthi.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("portfolio-theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.dataset.theme = saved;
+      }
+    } catch {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Project navigation">
+      <a class="wordmark" href="../index.html">
+        <span class="wordmark-mark">GK</span>
+        <span>Gokul Kumar<span class="wordmark-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryMenu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="primaryMenu">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="#problem-solution">Problem &amp; Solution</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path>
+          </svg>
+        </button>
+        <a class="button button-primary button-sm" href="https://tnea-counselling.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="detail-hero">
+      <div class="page-width">
+        <a class="breadcrumb" href="../index.html#projects">← Back to Portfolio</a>
+        <p class="eyebrow">Project 01 · Flagship AI &amp; RAG Case Study</p>
+        <h1>TNEA Saarthi – AI-Powered Engineering Counselling Assistant</h1>
+        <p class="detail-lead">
+          An engineering admission guidance assistant built to help Tamil Nadu students calculate TNEA cutoffs, verify PCM eligibility, explore colleges by community, district, and branch, and ask questions grounded in official TNEA information brochures.
+        </p>
+
+        <div class="tech-stack" style="margin-bottom: 24px;">
+          <span>Python</span>
+          <span>Streamlit</span>
+          <span>Pandas</span>
+          <span>ChromaDB</span>
+          <span>BM25 (rank-bm25)</span>
+          <span>Sentence Transformers (E5)</span>
+          <span>PyMuPDF</span>
+          <span>Tesseract OCR</span>
+          <span>OpenRouter LLM</span>
+          <span>Docker</span>
+        </div>
+
+        <div class="project-cta">
+          <a class="button button-primary" href="https://tnea-counselling.streamlit.app/" target="_blank" rel="noopener noreferrer">Open Live Streamlit App ↗</a>
+          <a class="button button-secondary" href="https://github.com/Gokul99400/tnea_final" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="problem-solution">
+      <p class="eyebrow">01 / Problem &amp; Solution</p>
+      <h2>Why deterministic rules and RAG must work together</h2>
+      <div class="two-col-cards">
+        <article class="info-card">
+          <h3>The Problem</h3>
+          <p>
+            Tamil Nadu Engineering Admissions (TNEA) spans hundreds of colleges, seven community reservation categories, dozens of engineering branches, and dense official brochure rules. Students often struggle to parse raw historical cutoff spreadsheets, calculate normalized cutoffs accurately, or verify whether an AI chatbot's college advice is real or hallucinated.
+          </p>
+        </article>
+        <article class="info-card">
+          <h3>The Solution</h3>
+          <p>
+            TNEA Saarthi separates conversational guidance from numerical decision logic. <strong>The LLM never selects, fabricates, or ranks colleges.</strong> All cutoff arithmetic, eligibility checks, community filtering, and 4-tier fallback recommendations execute in deterministic Python over structured college datasets, while a Hybrid RAG pipeline retrieves cited clauses directly from official TNEA PDFs. Historical cutoffs are presented strictly as reference points, never as guaranteed admission predictions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="architecture">
+      <p class="eyebrow">02 / System Architecture</p>
+      <h2>Modular pipeline from student query to grounded recommendation</h2>
+      <div class="arch-diagram">
+        <div class="arch-node">
+          <p class="eyebrow">Layer 1 · UI</p>
+          <h4>Streamlit Interface</h4>
+          <ul>
+            <li>Guided chat &amp; state progress</li>
+            <li>Sidebar quick-edit preferences</li>
+            <li>Class 12 marksheet upload</li>
+            <li>College comparison cards</li>
+          </ul>
+        </div>
+        <div class="arch-node">
+          <p class="eyebrow">Layer 2 · Routing</p>
+          <h4>Conversation &amp; OCR</h4>
+          <ul>
+            <li>Multi-turn slot filling</li>
+            <li>Entity &amp; follow-up resolver</li>
+            <li>PyMuPDF native PDF parsing</li>
+            <li>Tesseract OCR for scans</li>
+          </ul>
+        </div>
+        <div class="arch-node">
+          <p class="eyebrow">Layer 3 · Core Engine</p>
+          <h4>Deterministic Python</h4>
+          <ul>
+            <li>Cutoff math (M + P/2 + C/2)</li>
+            <li>Official eligibility rules</li>
+            <li>Pandas filtering &amp; ranking</li>
+            <li>4-tier zero-match fallback</li>
+          </ul>
+        </div>
+        <div class="arch-node">
+          <p class="eyebrow">Layer 4 · Knowledge</p>
+          <h4>Hybrid RAG &amp; Data</h4>
+          <ul>
+            <li>ChromaDB + E5 embeddings</li>
+            <li>SQLite BM25 lexical search</li>
+            <li>Reranker + page citations</li>
+            <li>Audited college &amp; URL master</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="features">
+      <p class="eyebrow">03 / Capabilities</p>
+      <h2>Key implemented features</h2>
+      <div class="two-col-cards">
+        <article class="info-card">
+          <h3>Counselling &amp; Discovery</h3>
+          <ul>
+            <li>TNEA cutoff calculation (<code>Maths + Physics/2 + Chemistry/2</code>) plus Class 12 marksheet PDF and scanned-image OCR extraction with manual edit confirmation.</li>
+            <li>Filtering across community categories (<code>OC</code>, <code>BC</code>, <code>BCM</code>, <code>MBC</code>, <code>SC</code>, <code>SCA</code>, <code>ST</code>), 38 canonical Tamil Nadu districts, and 25+ branch groups.</li>
+            <li>4-tier progressive zero-match relaxation across college ownership, nearby districts, eligible branches, and historical gap benchmarks.</li>
+            <li>Side-by-side college comparison and verified official college website links integrated from a 469-college audit.</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3>Official Document RAG &amp; Reliability</h3>
+          <ul>
+            <li>Hybrid semantic (ChromaDB with <code>multilingual-e5-small</code>) and lexical (BM25) retrieval over official TNEA information brochures.</li>
+            <li>Page and section citations with abstention guards so policy answers stay traceable to source PDFs.</li>
+            <li>Optional OpenRouter LLM integration for open-ended explanations while keeping core cutoff, eligibility, and college search functional even offline.</li>
+            <li>Covered by an automated <code>unittest</code> suite across counselling flow, OCR, RAG retrieval, and data integrity.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="detail-section page-width" id="screenshots">
+      <p class="eyebrow">04 / Application Gallery</p>
+      <h2>Actual application screenshots</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/tnea/01_homepage.png" data-zoom-caption="TNEA Saarthi — Welcome screen with guided counselling trigger, quick preferences, and marksheet uploader">
+            <img src="../assets/tnea/01_homepage.png" alt="TNEA Saarthi welcome screen" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Welcome &amp; Student Profile Sidebar</strong>
+            <small>Guided counselling launch, quick-edit filters, and Class 12 marksheet upload.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/tnea/03_cutoff_calculator.png" data-zoom-caption="TNEA Saarthi — Interactive PCM marks collection and deterministic cutoff calculation (186/200)">
+            <img src="../assets/tnea/03_cutoff_calculator.png" alt="TNEA Saarthi cutoff calculation chat flow" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Interactive Cutoff Calculator</strong>
+            <small>Collects Maths, Physics, and Chemistry marks and transitions into community selection.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/tnea/04_college_discovery.png" data-zoom-caption="TNEA Saarthi — College recommendations with historical cutoffs, cutoff difference, and official website links">
+            <img src="../assets/tnea/04_college_discovery.png" alt="TNEA Saarthi college recommendation cards" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>College Recommendations &amp; Official Links</strong>
+            <small>Displays historical community cutoffs, score gaps, and verified college URLs with clear disclaimers.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/tnea/05_eligibility.png" data-zoom-caption="TNEA Saarthi — Official TNEA 2026 Information Brochure RAG output with retrieved evidence citations">
+            <img src="../assets/tnea/05_eligibility.png" alt="TNEA Saarthi eligibility response with RAG citations" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Official Document RAG with Citations</strong>
+            <small>Cites exact brochure section, page number, and source link in retrieved evidence.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/tnea/06_final_screen.png" data-zoom-caption="TNEA Saarthi — Side-by-side college comparison table and one-tap follow-up refinement chips">
+            <img src="../assets/tnea/06_final_screen.png" alt="TNEA Saarthi college comparison table" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>College Comparison &amp; Follow-up Chips</strong>
+            <small>Compare 2 to 4 shortlisted colleges side-by-side and refine preferences in one click.</small>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <button type="button" data-zoom-image="../assets/saathi_2_recommendations.png" data-zoom-caption="TNEA Saarthi — Reach, Good Chance, and Safe Options tiering view">
+            <img src="../assets/saathi_2_recommendations.png" alt="TNEA Saarthi tiered college recommendations" loading="lazy">
+          </button>
+          <figcaption class="gallery-caption">
+            <strong>Tiered Recommendation View</strong>
+            <small>Separates options into Reach, Good Chance, and Safe tiers based on historical cutoff gaps.</small>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-pager">
+        <a class="button button-ghost" href="../index.html#projects">← Back to Portfolio</a>
+        <a class="button button-primary" href="thinkplacement.html">Next Project: ThinkPlacement →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <span>© <span id="currentYear"></span> Gokul Kumar · TNEA Saarthi Case Study</span>
+      <div class="footer-links">
+        <a href="https://tnea-counselling.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App</a>
+        <a href="https://github.com/Gokul99400/tnea_final" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="../index.html">Portfolio Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <dialog class="image-dialog" id="imageDialog" aria-label="Screenshot preview">
+    <button class="dialog-close" type="button" data-close-image aria-label="Close preview">×</button>
+    <img id="dialogImage" alt="">
+    <p id="imageCaption"></p>
+  </dialog>
+
+  <script src="../script.js"></script>
+</body>
+</html>
