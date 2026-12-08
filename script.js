@@ -234,3 +234,67 @@ setupContactForm();
 
 const yearEl = $("#currentYear");
 if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+// Hero background: a small "embedding space". The cursor is a query that links to its nearest neighbours.
+(function () {
+  const wrap = document.querySelector(".hero-wrap");
+  if (!wrap) return;
+  const canvas = document.createElement("canvas");
+  canvas.className = "hero-net";
+  canvas.setAttribute("aria-hidden", "true");
+  wrap.prepend(canvas);
+  const ctx = canvas.getContext("2d");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const points = Array.from({ length: innerWidth < 700 ? 45 : 100 }, () => ({
+    x: Math.random(), y: Math.random(),
+    vx: (Math.random() - 0.5) * 0.0004, vy: (Math.random() - 0.5) * 0.0004
+  }));
+  let w = 0, h = 0, query = null;
+
+  function draw() {
+    const css = getComputedStyle(document.documentElement);
+    const accent = css.getPropertyValue("--accent");
+    const spark = css.getPropertyValue("--spark");
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = accent;
+    ctx.globalAlpha = 0.55;
+    points.forEach(p => {
+      if (!still) {
+        p.x = (p.x + p.vx + 1) % 1;
+        p.y = (p.y + p.vy + 1) % 1;
+      }
+      ctx.beginPath();
+      ctx.arc(p.x * w, p.y * h, 2.2, 0, 7);
+      ctx.fill();
+    });
+    const q = query || { x: w * 0.55, y: h * 0.3 };
+    const distance = p => Math.hypot(p.x * w - q.x, p.y * h - q.y);
+    ctx.strokeStyle = ctx.fillStyle = spark;
+    ctx.globalAlpha = 0.7;
+    [...points].sort((a, b) => distance(a) - distance(b)).slice(0, 5).forEach(p => {
+      ctx.beginPath();
+      ctx.moveTo(q.x, q.y);
+      ctx.lineTo(p.x * w, p.y * h);
+      ctx.stroke();
+    });
+    ctx.beginPath();
+    ctx.arc(q.x, q.y, 5, 0, 7);
+    ctx.fill();
+  }
+  function resize() {
+    const ratio = devicePixelRatio || 1;
+    w = wrap.clientWidth;
+    h = wrap.clientHeight;
+    canvas.width = w * ratio;
+    canvas.height = h * ratio;
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+  new ResizeObserver(resize).observe(wrap);
+  wrap.addEventListener("pointermove", e => {
+    const box = wrap.getBoundingClientRect();
+    query = { x: e.clientX - box.left, y: e.clientY - box.top };
+    if (still) draw();
+  });
+  if (!still) (function loop() { draw(); requestAnimationFrame(loop); })();
+})();
